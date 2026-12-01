@@ -1,0 +1,1 @@
+# Your own extra domains to block (one per line; subdomains are blocked too)

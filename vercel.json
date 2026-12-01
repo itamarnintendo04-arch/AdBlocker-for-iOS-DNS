@@ -1,0 +1,11 @@
+{
+  "buildCommand": "node scripts/build.mjs",
+  "outputDirectory": "public",
+  "functions": {
+    "api/dns-query.js": { "includeFiles": "{data,lists}/**", "maxDuration": 10 }
+  },
+  "rewrites": [
+    { "source": "/:token/dns-query", "destination": "/api/dns-query?token=:token" },
+    { "source": "/:token/profile", "destination": "/api/profile?token=:token" }
+  ]
+}
